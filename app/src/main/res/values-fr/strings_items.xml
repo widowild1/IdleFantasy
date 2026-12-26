@@ -516,8 +516,8 @@
     <string name="item_coins_desc">La monnaie du royaume. À dépenser dans le magasin.</string>
     <string name="item_goblin_mail_name">Maille de Gobelin</string>
     <string name="item_goblin_mail_desc">Armure endommagée laissée par des gobelins. Se vend bien.</string>
-    <string name="item_imp_hide_name">Peau d’imp</string>
-    <string name="item_imp_hide_desc">Peau tannée d\'un imp.</string>
+    <string name="item_imp_hide_name">Peau de diablotin</string>
+    <string name="item_imp_hide_desc">Peau tannée d\'un diablotin.</string>
     <string name="item_spider_silk_name">Soie d\'araignée</string>
     <string name="item_spider_silk_desc">Soie fine tissée par de gigantesques araignées. Précieuse pour les artisans.</string>
     <string name="item_spider_fang_name">Croc d\'araignée</string>
@@ -899,7 +899,7 @@ Nécessite le niveau 99 d\'agriculture.</string>
     <string name="item_hellfire_staff_name">Bâton de Flammes Infernales</string>
     <string name="item_herblore_guild_cape_name">Cape de la Guilde des Herboristes</string>
     <string name="item_hp_cape_name">Cape de PV</string>
-    <string name="item_imp_pet_name">Imp de Compagnie</string>
+    <string name="item_imp_pet_name">Diablotin de Compagnie</string>
     <string name="item_iron_arrow_tip_name">Pointes de Flèche en Fer</string>
     <string name="item_iron_boots_name">Bottes en Fer</string>
     <string name="item_iron_chainbody_name">Cotte de Maille en Fer</string>

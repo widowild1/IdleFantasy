@@ -1753,9 +1753,9 @@
     <string name="town_church_no_bonus">Améliorez pour prolonger la durée des bénédictions</string>
     <string name="town_building_fairgrounds_name">Kermesse</string>
     <string name="town_fairgrounds_no_bonus">4 mini-jeux actifs disponibles, 10 minutes de temps de recharge</string>
-    <string name="town_fairgrounds_t1_bonus" formatted="false">Débloque Choisir un Gobelet, temps de recharge réduit à 7,5 minutes, +5 % de chance d\'obtention de ticket</string>
-    <string name="town_fairgrounds_t2_bonus" formatted="false">Débloque Plus Haut ou Plus Bas, +10% de chance d\'obtention de ticket</string>
-    <string name="town_fairgrounds_t3_bonus" formatted="false">Temps de recharge réduits à 5 minutes, +15% de chance d\'obtention de ticket</string>
+    <string name="town_fairgrounds_t1_bonus" formatted="false">Débloque Choisir un Gobelet, temps de recharge réduit à 7,5 minutes, +5 % de chance d\'obtention de billet</string>
+    <string name="town_fairgrounds_t2_bonus" formatted="false">Débloque Plus Haut ou Plus Bas, +10% de chance d\'obtention de billet</string>
+    <string name="town_fairgrounds_t3_bonus" formatted="false">Temps de recharge réduits à 5 minutes, +15% de chance d\'obtention de billet</string>
     <string name="town_building_garden_name">Jardin</string>
     <plurals name="town_garden_bonus">
         <item quantity="zero">Pas encore de parcelle de ferme supplémentaire</item>
@@ -2548,11 +2548,11 @@ Commencez par l\'onglet Aptitudes. Dirigez-vous vers Extraction ou Bûcheronnage
     <string name="carnival_prize_xp_lamp_small_desc">Donne 10 000 XP à une aptitude choisie.</string>
     <string name="carnival_prize_xp_lamp_large_name">Grande Lampe d\'XP</string>
     <string name="carnival_prize_xp_lamp_large_desc">Donne 50 000 XP à une aptitude choisie.</string>
-    <string name="carnival_ticket_balance">Tickets : %1$d</string>
+    <string name="carnival_ticket_balance">Billets : %1$d</string>
     <string name="carnival_idle_tab">Jeux en file</string>
     <string name="carnival_active_tab">Jeux actifs</string>
     <string name="carnival_shop_tab">Boutique des prix</string>
-    <string name="carnival_idle_hint">Mettez une session en file pour gagner des tickets. Un niveau plus élevé signifie plus de tickets.</string>
+    <string name="carnival_idle_hint">Mettez une session en file pour gagner des billets. Un niveau plus élevé signifie plus de billets.</string>
     <string name="carnival_archery_range">Stand de tir à l\'arc</string>
     <string name="carnival_idle_desc_archery">Tirez sur des cibles mobiles. Votre niveau de tir à distance augmente le rendement.</string>
     <string name="carnival_strongman_competition">Concours d\'hommes forts</string>
@@ -2562,7 +2562,7 @@ Commencez par l\'onglet Aptitudes. Dirigez-vous vers Extraction ou Bûcheronnage
     <string name="carnival_fishing_derby">Tournoi de pêche</string>
     <string name="carnival_idle_desc_fishing">Attrapez le plus grand poisson dans l\'étang. Votre niveau de pêche augmente le rendement.</string>
     <string name="carnival_skill_level">%1$s Nv.%2$d</string>
-    <string name="carnival_ticket_yield">~%1$d tickets/session</string>
+    <string name="carnival_ticket_yield">~%1$d billets/session</string>
     <string name="carnival_queue">Mettre en file</string>
     <string name="carnival_ring_toss">Lancer d\'anneaux</string>
     <string name="carnival_active_ring_desc">Lancez quand l\'indicateur atteint la zone cible dorée.</string>
@@ -2584,28 +2584,28 @@ Commencez par l\'onglet Aptitudes. Dirigez-vous vers Extraction ou Bûcheronnage
     <string name="carnival_appraisal_which">Lequel vaut le plus ?</string>
     <string name="carnival_play">Jouer</string>
     <string name="carnival_cooldown">Prêt dans %1$dm %2$ds</string>
-    <string name="carnival_ticket_cost">%1$d tickets</string>
+    <string name="carnival_ticket_cost">%1$d billets</string>
     <string name="carnival_redeem">Échanger</string>
     <string name="carnival_queue_added">Ajouté à la file d\'attente : %1$s.</string>
     <string name="carnival_queue_full">La file d\'attente est pleine.</string>
-    <string name="carnival_ring_won">Dans le mille ! +%1$d tickets</string>
+    <string name="carnival_ring_won">Dans le mille ! +%1$d billets</string>
     <string name="carnival_ring_missed">Cible manquée !</string>
-    <string name="carnival_hammer_perfect">Coup parfait ! +%1$d tickets</string>
-    <string name="carnival_hammer_good">Bon coup ! +%1$d tickets</string>
+    <string name="carnival_hammer_perfect">Coup parfait ! +%1$d billets</string>
+    <string name="carnival_hammer_good">Bon coup ! +%1$d billets</string>
     <string name="carnival_hammer_miss">Coup manqué !</string>
-    <string name="carnival_sequence_correct">Séquence correcte ! +%1$d tickets</string>
+    <string name="carnival_sequence_correct">Séquence correcte ! +%1$d billets</string>
     <string name="carnival_sequence_wrong">Mauvais ordre ! Réessayez.</string>
-    <string name="carnival_appraisal_correct">Exact ! +%1$d tickets</string>
+    <string name="carnival_appraisal_correct">Exact ! +%1$d billets</string>
     <string name="carnival_appraisal_wrong">Faux ! L\'objet le plus précieux était %1$s.</string>
     <string name="carnival_redeemed">Échangé : %1$s !</string>
-    <string name="carnival_not_enough_tickets">Pas assez de tickets.</string>
+    <string name="carnival_not_enough_tickets">Pas assez de billets.</string>
     <string name="carnival_lamp_redeemed">+%1$s XP en %2$s !</string>
     <string name="carnival_shell_game">Choisis un gobelet</string>
     <string name="carnival_active_shell_desc">Regarde quel gobelet cache la gemme, puis choisis-le après le mélange !</string>
     <string name="carnival_shell_showing">Regarde bien — la pierre précieuse est sous le gobelet %1$d</string>
     <string name="carnival_shell_watch">Regarde bien…</string>
     <string name="carnival_shell_pick">Sous quel gobelet est-il ?</string>
-    <string name="carnival_shell_won">Correct ! +%1$d tickets</string>
+    <string name="carnival_shell_won">Correct ! +%1$d billets</string>
     <string name="carnival_shell_missed">Faux ! La gemme était sous le gobelet %1$d.</string>
     <string name="carnival_shell_locked">Améliorez la kermesse au Palier 1 pour débloquer</string>
     <string name="carnival_higher_lower">Plus haut ou plus bas</string>
@@ -2615,14 +2615,14 @@ Commencez par l\'onglet Aptitudes. Dirigez-vous vers Extraction ou Bûcheronnage
     <string name="carnival_higher_lower_round">Manche %1$d sur %2$d</string>
     <string name="carnival_higher_lower_btn_higher">Plus haut</string>
     <string name="carnival_higher_lower_btn_lower">Plus bas</string>
-    <string name="carnival_higher_lower_result">%1$d/%2$d correctes — +%3$d tickets</string>
+    <string name="carnival_higher_lower_result">%1$d/%2$d correctes — +%3$d billets</string>
     <string name="carnival_higher_lower_locked">Améliorez la kermesse au Palier 2 pour débloquer</string>
     <string name="carnival_higher_lower_last_card">Dernière carte : %1$d</string>
     <string name="carnival_higher_lower_continue">Continuer</string>
     <string name="carnival_difficulty_label">Difficulté</string>
     <string name="carnival_difficulty_normal">Normal</string>
     <string name="carnival_difficulty_hard">Difficile</string>
-    <string name="carnival_ring_hard_hint" formatted="false">Difficile : cible à 52%–57%, 7 tickets</string>
+    <string name="carnival_ring_hard_hint" formatted="false">Difficile : cible à 52%–57%, 7 billets</string>
 
 
     <!-- ===== Magic Bean / Farming ===== -->
@@ -3350,7 +3350,7 @@ Commencez par l\'onglet Aptitudes. Dirigez-vous vers Extraction ou Bûcheronnage
     <string name="pet_forge_imp_source" formatted="false">Forge (6% de chance par session)</string>
     <string name="pet_coin_drake_source" formatted="false">Commerce (6% de chance par session)</string>
     <string name="pet_timber_sprite_source" formatted="false">Construction (6% de chance par session)</string>
-    <string name="pet_juggling_imp_source">Boutique des prix de la Kermesse (4 000 tickets)</string>
+    <string name="pet_juggling_imp_source">Boutique des prix de la Kermesse (4 000 billets)</string>
     <string name="pet_tower_pet_source">Jalon de la Tour de l\'Infini : Étage 100</string>
     <string name="pet_solstice_sprite_source">Raid de Sol Invictus durant l\'événement Solstice de la Flèche du Soleil (1/100 par élimination)</string>
     <string name="pet_lantern_wisp_source">Raid du Roi Creux durant l\'événement Sombre Moisson (1/100 par élimination)</string>

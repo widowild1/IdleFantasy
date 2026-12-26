@@ -61,14 +61,14 @@ fun DebugModifyAmountSheet(
             verticalArrangement = Arrangement.spacedBy(16.dp),
         ) {
             Text(
-                text  = "Debug: Modify Item Count",
+                text  = "Debug : Modifier la quantité d’objet",
                 style = MaterialTheme.typography.titleLarge,
             )
 
             OutlinedTextField(
                 value         = draftID,
                 onValueChange = { draftID = it },
-                label         = { Text("Item ID") },
+                label         = { Text("ID de l’objet") },
                 singleLine    = true,
                 modifier      = Modifier.fillMaxWidth(),
             )
@@ -78,7 +78,7 @@ fun DebugModifyAmountSheet(
                 onValueChange = { new ->
                     draftAmountText = new.filter { it.isDigit() }
                 },
-                label         = { Text("Item Amount") },
+                label         = { Text("Quantité de l’objet") },
                 singleLine    = true,
                 modifier      = Modifier.fillMaxWidth(),
                 keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
@@ -92,26 +92,26 @@ fun DebugModifyAmountSheet(
                 horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.End),
             ) {
                 TextButton(onClick = onDismiss) {
-                    Text("Cancel")
+                    Text("Annuler")
                 }
                 Spacer(Modifier.width(8.dp))
                 Button(
                     onClick = { onRemoveAmount(draftID.trim(), draftAmountText.toLong()) },
                     enabled = draftID.isNotBlank() && draftAmountText.isNotBlank() && draftAmountText.toLong() > 0,
                 ) {
-                    Text("Remove")
+                    Text("Supprimer")
                 }
                 Button(
                     onClick  = { onAddAmount(draftID.trim(), draftAmountText.toLong()) },
                     enabled  = draftID.isNotBlank() && draftAmountText.isNotBlank() && draftAmountText.toLong() > 0,
                 ) {
-                    Text("Add")
+                    Text("Ajouter")
                 }
                 Button(
                     onClick = { onSetAmount(draftID.trim(), draftAmountText.toLong()) },
                     enabled = draftID.isNotBlank() && draftAmountText.isNotBlank() && draftAmountText.toLong() > 0
                 ) {
-                    Text("Set")
+                    Text("Définir")
                 }
             }
         }

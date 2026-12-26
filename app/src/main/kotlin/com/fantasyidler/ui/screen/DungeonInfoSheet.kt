@@ -109,7 +109,7 @@ internal fun DungeonInfoSheet(
                         "${GameStrings.skillName(context, skill)}: $xp XP"
                     }
                     Column {
-                        Text("HP: ${enemy.hp}   Atk: ${enemy.combatStats.attackLevel}   Str: ${enemy.combatStats.strengthLevel}   Def: ${enemy.combatStats.defenseLevel}")
+                        Text("PV: ${enemy.hp}   Atq: ${enemy.combatStats.attackLevel}   For: ${enemy.combatStats.strengthLevel}   Déf: ${enemy.combatStats.defenseLevel}")
                         if (xp.isNotEmpty()) { Spacer(Modifier.height(4.dp)); Text(xp, style = MaterialTheme.typography.bodySmall) }
                         if (drops.isNotEmpty()) { Spacer(Modifier.height(4.dp)); Text(drops, style = MaterialTheme.typography.bodySmall) }
                     }

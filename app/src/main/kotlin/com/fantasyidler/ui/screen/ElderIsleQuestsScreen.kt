@@ -64,7 +64,7 @@ fun ElderIsleQuestsScreen(
 
     Scaffold(
         contentWindowInsets = WindowInsets.safeDrawing.only(WindowInsetsSides.Top),
-        topBar = { TopAppBar(title = { Text("Isle Quests") }) },
+        topBar = { TopAppBar(title = { Text("Quêtes de l’Île des Anciens") }) },
     ) { padding ->
         LazyColumn(
             modifier            = Modifier.fillMaxSize().padding(padding).padding(horizontal = 16.dp),
@@ -81,7 +81,7 @@ fun ElderIsleQuestsScreen(
                     Column(Modifier.padding(16.dp)) {
                         Row(verticalAlignment = Alignment.CenterVertically) {
                             Text(
-                                text       = "Main Quest Chain",
+                                text       = "Chaîne de quêtes principale",
                                 style      = MaterialTheme.typography.titleMedium,
                                 fontWeight = FontWeight.Bold,
                                 modifier   = Modifier.weight(1f),
@@ -100,7 +100,7 @@ fun ElderIsleQuestsScreen(
                         )
                         Spacer(Modifier.height(6.dp))
                         Text(
-                            text  = "Quests auto-complete when their objectives are met. Each act's completion unlocks new lore fragments in the Lore Master.",
+                            text  = "Les quêtes se terminent automatiquement lorsque leurs objectifs sont atteints. La réalisation de chaque acte débloque de nouveaux fragments de lore dans le Lore Master.",
                             style = MaterialTheme.typography.labelSmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
@@ -159,9 +159,9 @@ private fun QuestChainCard(row: ElderQuestRow) {
                     )
                 }
                 if (row.complete) {
-                    Text("Complete", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.SemiBold)
+                    Text("Terminé", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.SemiBold)
                 } else if (!row.unlocked) {
-                    Text("Locked", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Text("Verrouillé", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
             }
             if (row.unlocked) {

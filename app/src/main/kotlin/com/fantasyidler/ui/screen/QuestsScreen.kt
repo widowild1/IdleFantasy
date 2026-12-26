@@ -685,7 +685,7 @@ private fun QuestRow(
 
         if (BuildConfig.DEBUG && (questWithProgress.completed || questWithProgress.progress > 0)) {
             TextButton(onDebugReset) {
-                Text("Reset")
+                Text("Réinitialiser")
             }
         }
 

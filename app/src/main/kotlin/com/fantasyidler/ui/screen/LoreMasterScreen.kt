@@ -55,7 +55,7 @@ private data class LoreFragment(
 
 private val LORE: List<LoreFragment> = listOf(
     LoreFragment(
-        title           = "Prologue: Rowan's Note",
+        title           = "Prologue : Note de Rowan",
         body            = "\"You who sail here, know this. I am the last living student of the Ancient School of the Elders. My tutors are silent stones. What I have learned, I offer to those brave enough to walk the isle. Read gently. Some of what waits below is not meant to be woken.\"",
         unlockedByQuest = null,
         unlockHint      = "Given by Rowan upon your first landing.",
@@ -63,19 +63,19 @@ private val LORE: List<LoreFragment> = listOf(
 
     // Act I fragments
     LoreFragment(
-        title           = "I.a: The Coastline Was Once Kept",
+        title           = "I.a : Le littoral était préservé",
         body            = "\"The tide pools around the dock aren't natural. They were carved. Someone lined them with stone. The stones are older than any temple I have visited on the mainland, and their edges are precise the way old work rarely is. The isle was inhabited long before it was forgotten.\"",
         unlockedByQuest = "act1_first_steps",
         unlockHint      = "Rowan writes this after your first clears of the Beach.",
     ),
     LoreFragment(
-        title           = "I.b: The Rock Remembers",
+        title           = "I.b : La pierre se souvient",
         body            = "\"The mythrite you brought me is not natural ore. Its grain is too even, its colour too consistent. It reads as if it was grown, not formed. My grandmother told me a rhyme: 'the isle grows the isle back, block by patient block.' I never understood it. I am starting to.\"",
         unlockedByQuest = "act1_rowans_cache",
         unlockHint      = "Rowan writes after receiving her mythrite cache.",
     ),
     LoreFragment(
-        title           = "I.c: The Fish Are Old",
+        title           = "I.c : Les poissons sont anciens",
         body            = "\"The tidepool crab you cooked has a taste I remember only from a single fish my grandmother once served. She called it 'a scale off the elder shore.' She would not say more. The isle's food is not just old. It is the same food, in the same shapes, kept somehow.\"",
         unlockedByQuest = "act1_first_cooking",
         unlockHint      = "Rowan's kitchen notes after your cooking run.",
@@ -83,19 +83,19 @@ private val LORE: List<LoreFragment> = listOf(
 
     // Act II fragments
     LoreFragment(
-        title           = "II.a: The Grove Was a Garden",
+        title           = "II.a : Le bosquet était un jardin",
         body            = "\"The roots grow in rows. The trees are the same trees, spaced exactly, tended by no one. This grove was a garden, someone's garden, and whoever tended it left the shears where they last rested. They're still sharp.\"",
         unlockedByQuest = "act2_cutting_vines",
         unlockHint      = "Rowan's notes after your Forest clears.",
     ),
     LoreFragment(
-        title           = "II.b: A Ritual for Not Dying",
+        title           = "II.b : Un rituel pour ne pas mourir",
         body            = "\"The library's oldest text describes a rite the writers called the Grand Ritual. It promised the practitioner would not die. It does not say the practitioner would live. There is a difference. The text does not go on. I am not sure I want it to.\"",
         unlockedByQuest = "act2_library_salvage",
         unlockHint      = "Recovered once you help Rowan shore up the library.",
     ),
     LoreFragment(
-        title           = "II.c: The Order That Bore the Ritual",
+        title           = "II.c : L’ordre à l’origine du rituel",
         body            = "\"They called themselves the Elders. Not as a title of age, but of station: those who came first, and those who would still be here when everyone else was gone. Your Coastal armour matches an illustration on the second wall. The measurements are identical. They wore what you wear now.\"",
         unlockedByQuest = "act2_first_armor",
         unlockHint      = "Rowan compares your first Coastal set to the library plates.",
@@ -103,19 +103,19 @@ private val LORE: List<LoreFragment> = listOf(
 
     // Act III fragments
     LoreFragment(
-        title           = "III.a: The Peak Was Their Altar",
+        title           = "III.a : Le sommet était leur autel",
         body            = "\"The summit is a ring. The ring is a seal. The stones of the ring are not carved. They are named. Each stone is one of the Elders. There are hundreds of stones. That was, I think, once the whole order.\"",
         unlockedByQuest = "act3_ascent",
         unlockHint      = "Rowan's map after your Volcano clears.",
     ),
     LoreFragment(
-        title           = "III.b: The Alloy That Holds",
+        title           = "III.b : L’alliage qui retient",
         body            = "\"Your Voidsteel and the seal's stones are the same substance. The Elders bound themselves with what they mined here. They literally cast their names into the alloy. This is how you contain something that will not stop wanting to live: you write your own name against its name, and hold.\"",
         unlockedByQuest = "act3_voidsteel_study",
         unlockHint      = "Rowan compares Voidsteel ore to a shard of the seal.",
     ),
     LoreFragment(
-        title           = "III.c: The One Who Would Not Sit Down",
+        title           = "III.c : Celui qui refusa de s’allonger",
         body            = "\"Every Elder walked to the ring and lay themselves down as a stone. Every Elder but one. The last of them refused, and so the others bound that one inside the seal instead of joining it. His stone would have been carved 'Merren.' It's the same word my grandmother would sometimes say in her sleep, and never in the day.\"",
         unlockedByQuest = "act3_grove_gear",
         unlockHint      = "Rowan reads to you from the sealing site's ledger.",
@@ -123,19 +123,19 @@ private val LORE: List<LoreFragment> = listOf(
 
     // Act IV fragments
     LoreFragment(
-        title           = "IV.a: The Chamber Is Flooding",
+        title           = "IV.a : La chambre se remplit d’eau",
         body            = "\"The caldera below the peak was dry when the seal was cast. It is now filling with sea. The seal is failing not because someone attacks it from the outside, but because the thing inside it has spent every one of the intervening centuries learning the seal's shape from the inside. When it breaks the seal, it breaks it with the seal's own hands.\"",
         unlockedByQuest = "act4_descent",
         unlockHint      = "Rowan writes this after your descents into the Abyss.",
     ),
     LoreFragment(
-        title           = "IV.b: The Ritual's True Cost",
+        title           = "IV.b : Le véritable coût du rituel",
         body            = "\"The Grand Ritual did not fail. It worked. The practitioners lived. What it took, in exchange, was everything that made those lives worth living: their names, their kin, their remembered dead. The oldest Elders were the emptiest. The Last Elder is the oldest of them all. He does not remember he was once Merren, or that Merren once had a granddaughter, or that that granddaughter is standing on this isle right now. Rowan wrote none of this down. She said it to me in one breath.\"",
         unlockedByQuest = "act4_full_set",
         unlockHint      = "Rowan speaks this once you finish the full Elder set.",
     ),
     LoreFragment(
-        title           = "IV.c: Epilogue: What You Bring Back",
+        title           = "IV.c : Épilogue : Ce que tu rapportes",
         body            = "\"He did not know me. He knew my armour, because he wore it once. He knew the seal, because he made it. When it came apart, when I struck the last of him down, he did what no other Elder did: he remembered. Not my name. Not his. He remembered the taste of the crab I served him at the peak. My grandmother's recipe.\"\n\n\"That was enough. The isle recognises you now. The stones on the peak have one fewer name, and one more. Whatever you build after this is your own story.\"",
         unlockedByQuest = "act4_face_last_elder",
         unlockHint      = "Rowan's final letter after the Last Elder falls.",

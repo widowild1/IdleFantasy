@@ -970,7 +970,7 @@
     <string name="character_race_human">Humain</string>
     <string name="character_race_elf">Elfe</string>
     <string name="character_race_dwarf">Nain</string>
-    <string name="character_race_orc">Orque</string>
+    <string name="character_race_orc">Orc</string>
     <string name="character_race_halfling">Halfelin</string>
     <string name="character_race_gnome">Gnome</string>
 
@@ -2290,7 +2290,7 @@ Commencez par l\'onglet Aptitudes. Dirigez-vous vers Extraction ou Bûcheronnage
     <string name="siege_faction_restless_dead_name">Les Morts agités</string>
     <string name="siege_faction_bandit_gang_name">Bande de bandits</string>
     <string name="siege_faction_dark_order_name">L\'Ordre sombre</string>
-    <string name="siege_faction_orc_horde_name">Horde orque</string>
+    <string name="siege_faction_orc_horde_name">Horde orc</string>
     <string name="siege_faction_infernal_host_name">Ost infernale</string>
     <string name="siege_faction_ancient_wrath_name">Courroux ancien</string>
     <string name="siege_faction_void_legion_name">Légion du Vide</string>
@@ -2298,7 +2298,7 @@ Commencez par l\'onglet Aptitudes. Dirigez-vous vers Extraction ou Bûcheronnage
     <string name="siege_warlord_bone_marshal_name">Maréchal d\'os</string>
     <string name="siege_warlord_bandit_king_name">Roi des bandits</string>
     <string name="siege_warlord_black_knight_name">Commandant chevalier noir</string>
-    <string name="siege_warlord_orc_warlord_name">Seigneur de guerre orque</string>
+    <string name="siege_warlord_orc_warlord_name">Seigneur de guerre orc</string>
     <string name="siege_warlord_pit_lord_name">Seigneur des fosses</string>
     <string name="siege_warlord_elder_wyrm_name">Wyrm ancien</string>
     <string name="siege_warlord_void_herald_name">Héraut du Vide</string>

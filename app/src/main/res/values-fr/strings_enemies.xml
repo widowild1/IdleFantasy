@@ -8,7 +8,7 @@
     <string name="enemy_bandit_name">Bandit</string>
     <string name="enemy_guard_name">Garde</string>
     <string name="enemy_dark_wizard_name">Sorcier Noir</string>
-    <string name="enemy_orc_warrior_name">Guerrier Orque</string>
+    <string name="enemy_orc_warrior_name">Guerrier Orc</string>
     <string name="enemy_spider_name">Araignée Géante</string>
     <string name="enemy_wild_monkey_name">Singe Sauvage</string>
     <string name="enemy_rogue_name">Brigand</string>
@@ -123,7 +123,7 @@
     <string name="boss_demon_lord_name">Seigneur Démon</string>
     <string name="boss_demon_lord_desc">Un ancien démon des abysses, maître de la magie noire.</string>
     <string name="boss_kurzul_name">Kur’zul</string>
-    <string name="boss_kurzul_desc">Le nécromancien orque qui a mené la première expédition du Triptyque, attendant à l\'autel du Temple de Kargral avec une lame de flamme froide.</string>
+    <string name="boss_kurzul_desc">Le nécromancien orc qui a mené la première expédition du Triptyque, attendant à l\'autel du Temple de Kargral avec une lame de flamme froide.</string>
     <string name="boss_kraken_name">Kraken</string>
     <string name="boss_kraken_desc">La terreur des mers profondes, un monstre marin colossal.</string>
     <string name="boss_balrog_name">Braise Gothique</string>
@@ -235,7 +235,7 @@
     <string name="dungeon_hard_fortress_ruins_name">Ruines de la forteresse (Difficile)</string>
     <string name="dungeon_hard_fortress_ruins_desc">Un mur de bouclier qu’aucune épée ne peut briser. Apportez des flèches ou des sorts.</string>
     <string name="dungeon_hard_orc_stronghold_name">Bastion des Orcs (Difficile)</string>
-    <string name="dungeon_hard_orc_stronghold_desc">Plus vous blessez un orque, plus il frappe fort.</string>
+    <string name="dungeon_hard_orc_stronghold_desc">Plus vous blessez un orc, plus il frappe fort.</string>
     <string name="dungeon_hard_volcanic_depths_name">Profondeurs volcaniques (Difficile)</string>
     <string name="dungeon_hard_volcanic_depths_desc">Le sol lui-même brûle. Chaque minute ici fait mal.</string>
     <string name="dungeon_hard_dragon_lair_name">Repaire du dragon (Difficile)</string>
@@ -261,7 +261,7 @@
     <string name="enemy_hard_shieldwall_sentinel_name">Sentinelle du mur de boucliers</string>
     <string name="enemy_hard_bastion_knight_name">Chevalier du Bastion</string>
     <string name="enemy_hard_bloodrage_berserker_name">Berserker de rage sanglante</string>
-    <string name="enemy_hard_orc_warchief_name">Chef de guerre orque</string>
+    <string name="enemy_hard_orc_warchief_name">Chef de guerre orc</string>
     <string name="enemy_hard_magma_brute_name">Brute de magma</string>
     <string name="enemy_hard_cinder_fiend_name">Démon des cendres</string>
     <string name="enemy_hard_ashen_drake_name">Drake cendré</string>

@@ -120,7 +120,7 @@ fun CharacterSetupSheet(
                         FilterChip(
                             selected = draftGender == gender,
                             onClick  = { draftGender = if (draftGender == gender) "" else gender },
-                            label    = { Text(GameStrings.genderName(context, gender)) },
+                            label    = { Text(GameStrings.genderName(context, gender.lowercase())) },
                         )
                     }
                 }

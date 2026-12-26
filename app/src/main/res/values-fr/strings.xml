@@ -2401,8 +2401,8 @@ Commencez par l\'onglet Aptitudes. Dirigez-vous vers Extraction ou Bûcheronnage
     <string name="pet_coin_drake_stage3_name">Wyrm des trésors</string>
     <string name="pet_timber_sprite_stage2_name">Gardien du bois</string>
     <string name="pet_timber_sprite_stage3_name">Titan du bois</string>
-    <string name="pet_juggling_imp_stage2_name">Diablotin bouffon</string>
-    <string name="pet_juggling_imp_stage3_name">Diablotin maître de piste</string>
+    <string name="pet_juggling_imp_stage2_name">Imp bouffon</string>
+    <string name="pet_juggling_imp_stage3_name">Imp maître de piste</string>
     <string name="pet_tower_pet_stage2_name">Sentinelle de granit</string>
     <string name="pet_tower_pet_stage3_name">Colosse de la tour</string>
     <string name="pet_solstice_sprite_stage2_name">Éclat du solstice</string>
@@ -3117,8 +3117,8 @@ Commencez par l\'onglet Aptitudes. Dirigez-vous vers Extraction ou Bûcheronnage
     <!-- Pet names and descriptions -->
     <string name="pet_dragon_whelp_name">Dragonnet</string>
     <string name="pet_dragon_whelp_desc">Un jeune dragon qui augmente votre prouesse de combat.</string>
-    <string name="pet_imp_pet_name">Diablotin de Compagnie</string>
-    <string name="pet_imp_pet_desc">Un diablotin malicieux qui améliore votre entraînement de Prière.</string>
+    <string name="pet_imp_pet_name">Imp de Compagnie</string>
+    <string name="pet_imp_pet_desc">Un imp malicieux qui améliore votre entraînement de Prière.</string>
     <string name="pet_baby_kraken_name">Petit Kraken</string>
     <string name="pet_baby_kraken_desc">Un tout petit kraken qui augmente votre habilité en Cuisine.</string>
     <string name="pet_rock_golem_name">Golem de Pierre</string>
@@ -3147,14 +3147,14 @@ Commencez par l\'onglet Aptitudes. Dirigez-vous vers Extraction ou Bûcheronnage
     <string name="pet_gem_golem_desc">Une toute petite créature sculptée à partir d\'éclats de gemmes et de poussière de polissage. Elle garde vos outils bien affûtés.</string>
     <string name="pet_feather_drake_name">Dragon à Plumes</string>
     <string name="pet_feather_drake_desc">Un dragon miniature entièrement constitué d\'empennages de flèches. Étonnamment aérodynamique.</string>
-    <string name="pet_forge_imp_name">Diablotin de forge</string>
-    <string name="pet_forge_imp_desc">Un diablotin malicieux qui vit dans la forge. Sa peau durcie par la chaleur est insensible aux brûlures.</string>
+    <string name="pet_forge_imp_name">Imp de forge</string>
+    <string name="pet_forge_imp_desc">Un imp malicieux qui vit dans la forge. Sa peau durcie par la chaleur est insensible aux brûlures.</string>
     <string name="pet_coin_drake_name">Dragon à Pièces</string>
     <string name="pet_coin_drake_desc">Un dragonceau élevé à un régime de pièces d\'or. Il a un flair étonnant pour le profit.</string>
     <string name="pet_timber_sprite_name">Farfadet des Bois</string>
     <string name="pet_timber_sprite_desc">Un esprit de la forêt s\'est éveillé de la sciure et du bois d\'œuvre. Il sait exactement où doit aller chaque clou.</string>
-    <string name="pet_juggling_imp_name">Diablotin Jongleur</string>
-    <string name="pet_juggling_imp_desc" formatted="false">Un diablotin malicieux qui jongle avec vos soucis pour les faire disparaître. Augmente de 3 % l\'XP de toutes les aptitudes.</string>
+    <string name="pet_juggling_imp_name">Imp Jongleur</string>
+    <string name="pet_juggling_imp_desc" formatted="false">Un imp malicieux qui jongle avec vos soucis pour les faire disparaître. Augmente de 3 % l\'XP de toutes les aptitudes.</string>
     <string name="pet_tower_pet_name">Gardien de Pierre</string>
     <string name="pet_tower_pet_desc">Un ancien golem de pierre qui garde les secrets de la tour. Augmente l\'XP de combat.</string>
     <string name="pet_solstice_sprite_name">Farfadet du Solstice</string>
@@ -3922,7 +3922,7 @@ Commencez par l\'onglet Aptitudes. Dirigez-vous vers Extraction ou Bûcheronnage
     <string name="hard_affix_stampede_name">Débandade</string>
     <string name="hard_affix_stampede_desc">Les ennemis arrivent par paires ; chaque tour d’attaque apporte donc deux coups.</string>
     <string name="hard_affix_hexfire_name">Feu maléfique</string>
-    <string name="hard_affix_hexfire_desc">Les diablotins évitent la moitié des attaques au corps à corps et à distance. La magie touche toujours.</string>
+    <string name="hard_affix_hexfire_desc">Les imps évitent la moitié des attaques au corps à corps et à distance. La magie touche toujours.</string>
     <string name="hard_affix_ambush_name">Embuscade</string>
     <string name="hard_affix_ambush_desc">Les 3 premières attaques de chaque ennemi infligent le double de dégâts.</string>
     <string name="hard_affix_venom_name">Venin</string>
@@ -3983,7 +3983,7 @@ Commencez par l\'onglet Aptitudes. Dirigez-vous vers Extraction ou Bûcheronnage
     <string name="boss_awakened_king_black_dragon_name">Roi dragon noir éveillé</string>
     <string name="boss_awakened_king_black_dragon_desc">Réveillé par son effigie, le vieux dragon brûle plus que jamais. Les flèches percent ses écailles là où les épées glissent.</string>
     <string name="boss_awakened_demon_lord_name">Seigneur démon éveillé</string>
-    <string name="boss_awakened_demon_lord_desc">Il invoque des diablotins pour soigner ses blessures. Les sorts sont les plus efficaces contre les démons.</string>
+    <string name="boss_awakened_demon_lord_desc">Il invoque des imps pour soigner ses blessures. Les sorts sont les plus efficaces contre les démons.</string>
     <string name="boss_awakened_kraken_name">Kraken éveillé</string>
     <string name="boss_awakened_kraken_desc">Ses tentacules se durcissent contre les lames, puis contre les sorts. Les flèches trouvent les lacunes.</string>
     <string name="boss_awakened_the_vault_guardian_name">Gardien du Coffre éveillé</string>

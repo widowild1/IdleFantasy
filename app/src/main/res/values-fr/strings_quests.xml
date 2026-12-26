@@ -371,7 +371,7 @@
 
     <!-- Dungeon exploration extended -->
     <string name="quest_dungeon_imp_1_name">Explorateur de Donjon VII</string>
-    <string name="quest_dungeon_imp_1_objective">Terminer la Grotte des Diablotins 5 fois</string>
+    <string name="quest_dungeon_imp_1_objective">Terminer la Grotte des imps 5 fois</string>
     <string name="quest_dungeon_infernal_1_name">Maître du Donjon IV</string>
     <string name="quest_dungeon_infernal_1_objective">Terminer la Forteresse Infernale 5 fois</string>
     <string name="quest_dungeon_ancient_1_name">Maître du Donjon V</string>

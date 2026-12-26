@@ -17,7 +17,7 @@
     <string name="enemy_troll_name">Troll des Montagnes</string>
     <string name="enemy_demon_name">Démon Insignifiant</string>
     <string name="enemy_dragon_name">Dragon Vert</string>
-    <string name="enemy_imp_name">Diablotin</string>
+    <string name="enemy_imp_name">Imp</string>
     <string name="enemy_chicken_name">Poulet</string>
     <string name="enemy_sheep_name">Mouton</string>
     <string name="enemy_cow_name">Vache</string>
@@ -44,7 +44,7 @@
     <string name="enemy_corrupted_mage_name">Mage Corrompu</string>
     <string name="enemy_cutpurse_name">Vide-Gousset</string>
     <string name="enemy_arcane_construct_name">Création Arcanique</string>
-    <string name="enemy_storm_imp_name">Diablotin de Tempête</string>
+    <string name="enemy_storm_imp_name">Imp de Tempête</string>
     <string name="enemy_sky_serpent_name">Serpent du Ciel</string>
     <string name="enemy_cloud_giant_name">Géant de Nuage</string>
     <string name="enemy_sun_wisp_name">Feu Follet de Soleil</string>
@@ -76,8 +76,8 @@
     <string name="enemy_guild_master_name">Grand Maître de la Guilde</string>
 
     <!-- ===== Dungeon names and descriptions ===== -->
-    <string name="dungeon_imp_cavern_name">Caverne des Diablotins</string>
-    <string name="dungeon_imp_cavern_desc">Une grotte peu profonde peuplée de petits diablotins espiègles. Idéal pour les débutants !</string>
+    <string name="dungeon_imp_cavern_name">Caverne des imps</string>
+    <string name="dungeon_imp_cavern_desc">Une grotte peu profonde peuplée de petits imps espiègles. Idéal pour les débutants !</string>
     <string name="dungeon_goblin_cave_name">Cave des gobelins</string>
     <string name="dungeon_goblin_cave_desc">Une grotte sombre infestée de gobelins et de rats géants. Un endroit idéal pour que les nouveaux aventuriers s\'entraînent.</string>
     <string name="dungeon_spider_den_name">Repaire des araignées</string>
@@ -113,7 +113,7 @@
     <string name="dungeon_hollowfen_name">Le Marais Creux</string>
     <string name="dungeon_hollowfen_desc">Un marais noyé de brume, où reposent des tertres engloutis et où les morts de la moisson marchent encore. Fait partie de l\'événement de la Sombre Moisson.</string>
     <string name="dungeon_cloud_kingdom_name">Royaume de Nuage</string>
-    <string name="dungeon_cloud_kingdom_desc">Un royaume au-dessus des nuages, que l\'on atteint en grimpant le long d\'un légendaire haricot géant. Des géants arpentent de vastes îles flottantes, des serpents célestes dérivent entre les bancs de nuages et des diablotins de tempête crépitent d\'une énergie agitée. Rares sont ceux qui l\'ont vu. Plus rares encore sont ceux qui en sont revenus pour le raconter.</string>
+    <string name="dungeon_cloud_kingdom_desc">Un royaume au-dessus des nuages, que l\'on atteint en grimpant le long d\'un légendaire haricot géant. Des géants arpentent de vastes îles flottantes, des serpents célestes dérivent entre les bancs de nuages et des imps de tempête crépitent d\'une énergie agitée. Rares sont ceux qui l\'ont vu. Plus rares encore sont ceux qui en sont revenus pour le raconter.</string>
     <string name="dungeon_blightwood_name">Le Bois Flétri</string>
     <string name="dungeon_blightwood_desc">Une forêt en décomposition située bien au-delà du Marais Creux, où se rassemblent les horreurs les plus redoutables de la Sombre Moisson. Fait partie de l\'événement de la Sombre Moisson.</string>
 
@@ -222,8 +222,8 @@
     <!-- Hard Mode dungeons and enemies -->
     <string name="dungeon_hard_farm_name">Ferme (Difficile)</string>
     <string name="dungeon_hard_farm_desc">La ferme est devenue sauvage. Les taureaux et les sangliers chargent par paires.</string>
-    <string name="dungeon_hard_imp_cavern_name">Caverne des diablotins (Difficile)</string>
-    <string name="dungeon_hard_imp_cavern_desc">Des diablotins qui clignotent hors de portée. Seuls les sorts les trouvent.</string>
+    <string name="dungeon_hard_imp_cavern_name">Caverne des imps (Difficile)</string>
+    <string name="dungeon_hard_imp_cavern_desc">Des imps qui clignotent hors de portée. Seuls les sorts les trouvent.</string>
     <string name="dungeon_hard_goblin_cave_name">Grotte des gobelins (Difficile)</string>
     <string name="dungeon_hard_goblin_cave_desc">Ici, chaque gobelin frappe en premier, et frappe fort.</string>
     <string name="dungeon_hard_spider_den_name">Tanière d’araignée (Difficile)</string>
@@ -246,8 +246,8 @@
     <string name="dungeon_hard_ancient_temple_desc">Des protections qui punissent chaque frappe manquée.</string>
     <string name="enemy_hard_rampaging_bull_name">Taureau déchaîné</string>
     <string name="enemy_hard_feral_boar_name">Sanglier sauvage</string>
-    <string name="enemy_hard_blink_imp_name">Diablotin clignotant</string>
-    <string name="enemy_hard_hexcaller_imp_name">Diablotin maléficieur</string>
+    <string name="enemy_hard_blink_imp_name">Imp clignotant</string>
+    <string name="enemy_hard_hexcaller_imp_name">Imp maléficieur</string>
     <string name="enemy_hard_goblin_cutthroat_name">Gobelin égorgeur</string>
     <string name="enemy_hard_goblin_ambusher_name">Gobelin embusqué</string>
     <string name="enemy_hard_venomweaver_name">Tisse-venin</string>
